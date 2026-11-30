@@ -1,3 +1,5 @@
+> **Moved.** This package now lives in [mirafive/sdk-js](https://github.com/mirafive/sdk-js/tree/main/packages/vue). This repository is archived: open issues and pull requests there.
+
 # @mirafive/vue
 
 MIRA FIVE for Vue 3: consent-aware analytics and revenue attribution as a plugin, with
